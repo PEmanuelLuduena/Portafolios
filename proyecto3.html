@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Tienda</title>
+<style>
+body { font-family: Arial; background: #fafafa; margin: 0; padding: 1rem; }
+.producto { border: 1px solid #ccc; padding: 1rem; margin: 1rem; display: inline-block; width: 150px; text-align: center; }
+button { background: #27ae60; color: white; border: none; padding: 0.5rem; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Mini Tienda</h1>
+<div id="productos"></div>
+<script>
+const productos = [
+  {nombre: "Remera", precio: 1000},
+  {nombre: "Gorra", precio: 500},
+];
+
+const cont = document.getElementById('productos');
+productos.forEach(p=>{
+  cont.innerHTML += `<div class="producto">
+    <h3>${p.nombre}</h3><p>$${p.precio}</p>
+    <button onclick="alert('Agregado al carrito')">Comprar</button>
+  </div>`;
+});
+</script>
+</body>
+</html>

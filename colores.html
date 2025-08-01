@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generador de Colores</title>
+<style>
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;font-family:Arial;}
+button{padding:10px 20px;margin-top:20px;font-size:1.2rem;}
+</style>
+</head>
+<body>
+<h1 id="color">#ffffff</h1>
+<button onclick="cambiar()">Cambiar Color</button>
+<script>
+function cambiar(){
+  const c='#'+Math.floor(Math.random()*16777215).toString(16);
+  document.body.style.background=c;
+  document.getElementById('color').textContent=c;
+}
+</script>
+</body>
+</html>

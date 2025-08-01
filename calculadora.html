@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<style>
+body { font-family: Arial; background:#333; color:white; text-align:center; }
+#calc { display: inline-block; background:#444; padding:1rem; border-radius:10px; }
+button { padding:10px; margin:5px; font-size:1.2rem; }
+input { width:180px; font-size:1.2rem; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<h1>Calculadora</h1>
+<div id="calc">
+  <input id="pantalla" readonly><br>
+  <button onclick="add('1')">1</button><button onclick="add('2')">2</button><button onclick="add('3')">3</button><br>
+  <button onclick="add('+')">+</button><button onclick="add('-')">-</button><button onclick="add('*')">*</button><br>
+  <button onclick="add('/')">/</button><button onclick="res()">=</button><button onclick="clr()">C</button>
+</div>
+<script>
+let p=document.getElementById('pantalla');
+function add(v){p.value+=v}
+function res(){p.value=eval(p.value)}
+function clr(){p.value=''}
+</script>
+</body>
+</html>
